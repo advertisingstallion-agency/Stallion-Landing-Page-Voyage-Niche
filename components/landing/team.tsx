@@ -20,12 +20,12 @@ const members = [
     "/team/abderrahmane.png",
     "Veille à la qualité des livraisons et à la cohésion de l’équipe, projet après projet.",
   ],
-  [
-    "Said",
-    "Directeur technique, ingénieur logiciel senior et spécialiste IA",
-    "/team/said.png",
-    "Conçoit les systèmes et l’IA qui propulsent nos projets les plus exigeants sur le plan technique.",
-  ],
+  // [
+  //   "Said",
+  //   "Directeur technique, ingénieur logiciel senior et spécialiste IA",
+  //   "/team/said.png",
+  //   "Conçoit les systèmes et l’IA qui propulsent nos projets les plus exigeants sur le plan technique.",
+  // ],
   [
     "Hicham",
     "Développeur full stack senior, spécialiste en automatisation",
